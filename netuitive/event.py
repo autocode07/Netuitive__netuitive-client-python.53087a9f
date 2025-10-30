@@ -48,21 +48,10 @@ class Event(object):
         if source is not None:
             self.source = source
 
-        if tags is not None:
-            self.tags = []
-            for t in tags:
-                self.tags.append(Tag(t[0], t[1]))
-
         if timestamp is None:
             self.timestamp = int(time.mktime(time.gmtime())) * 1000
         else:
             self.timestamp = timestamp * 1000
-
-        if (self.type == 'INFO' and
-                message is not None and
-                level is not None):
-
-            self.data = EventType(elementId, 'INFO', message, level)
 
 
 class EventType(object):
