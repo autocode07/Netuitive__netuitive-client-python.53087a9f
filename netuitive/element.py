@@ -169,7 +169,3 @@ class Element(object):
                                    avg,
                                    sum,
                                    cnt))
-
-    def clear_samples(self):
-        self.metrics = []
-        self.samples = []
