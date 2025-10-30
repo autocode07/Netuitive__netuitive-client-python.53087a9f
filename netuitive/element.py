@@ -20,17 +20,16 @@ class Element(object):
     """
 
     def __init__(self, ElementType='SERVER', location=None):
+        """TODO: Implement this function"""
         self.type = ElementType
-        self.tags = []
-        self.attributes = []
-        self.relations = []
-        self.metrics = []
-        self.samples = []
+        self.location = location
         self.id = None
         self.name = None
-
-        if location is not None:
-            self.location = location
+        self.attributes = []
+        self.relations = []
+        self.tags = []
+        self.metrics = []
+        self.samples = []
 
     def _sanitize(self, s):
         """
