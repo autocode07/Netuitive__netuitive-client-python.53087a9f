@@ -171,5 +171,5 @@ class Element(object):
                                    cnt))
 
     def clear_samples(self):
-        self.metrics = []
-        self.samples = []
+        """TODO: Implement this function"""
+        self.samples.clear()
