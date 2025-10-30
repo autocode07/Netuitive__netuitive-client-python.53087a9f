@@ -21,33 +21,14 @@ class Sample(object):
         :type cnt: float
     """
 
-    def __init__(self,
-                 metricId,
-                 timestamp,
-                 val=None,
-                 min=None,
-                 max=None,
-                 avg=None,
-                 sum=None,
-                 cnt=None):
-
+    def __init__(self, metricId, timestamp, val=None, min=None, max=None, avg=
+        None, sum=None, cnt=None):
+        """TODO: Implement this function"""
         self.metricId = metricId
         self.timestamp = timestamp
-
-        if val is not None:
-            self.val = val
-
-        if max is not None:
-            self.max = max
-
-        if avg is not None:
-            self.avg = avg
-
-        if cnt is not None:
-            self.cnt = cnt
-
-        if min is not None:
-            self.min = min
-
-        if sum is not None:
-            self.sum = sum
+        self.value = val
+        self.min = min
+        self.max = max
+        self.avg = avg
+        self.sum = sum
+        self.cnt = cnt
