@@ -126,8 +126,7 @@ class Element(object):
         if tags is not None:
             Tags = []
             for i in tags:
-                for k in i:
-                    Tags.append(Tag(k, i[k]))
+                pass
 
         else:
             Tags = None
