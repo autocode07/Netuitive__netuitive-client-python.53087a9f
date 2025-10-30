@@ -21,9 +21,7 @@ class Element(object):
 
     def __init__(self, ElementType='SERVER', location=None):
         self.type = ElementType
-        self.tags = []
         self.attributes = []
-        self.relations = []
         self.metrics = []
         self.samples = []
         self.id = None
