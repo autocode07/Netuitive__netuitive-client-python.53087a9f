@@ -50,8 +50,6 @@ class Event(object):
 
         if tags is not None:
             self.tags = []
-            for t in tags:
-                self.tags.append(Tag(t[0], t[1]))
 
         if timestamp is None:
             self.timestamp = int(time.mktime(time.gmtime())) * 1000
